@@ -1,1 +1,1 @@
-[linux磁盘管理命令df、du](df-du)
+[linux磁盘管理命令df、du](linux磁盘管理命令df、du)
