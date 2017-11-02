@@ -29,11 +29,9 @@ df命令各个选项的含有如下：
 输入： df -h
 输出：
 Filesystem    Size    Used    Avail    Use%    Mounted on
-/dev/mapper/VolGroup-lv_root
-			 8.3G    2.2G    5.7G     28%     /
 tmpfs         1.9G    12k     1.9G     1%      /dev/shm
 /dev/sda1     477M    72M     380M     16%     /boot
-/dev/sda3	  89G     76G     8.4G     91%     /data
+/dev/sda3     89G     76G     8.4G     91%     /data
 ```
 
 第一列代表文件系统对应的设备文件的路径名；第二列给出分区包含的数据块(1024字节)的数目；第三、四列分别表示已用和可用的数据块数目；第五列表示文件系统的安装点。
